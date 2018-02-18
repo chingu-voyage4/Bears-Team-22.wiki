@@ -43,6 +43,8 @@ Straight from the roadmap:
 
 •	Back End
 
+•	Wireframing / styling
+
 
 ## 5. Anything else?
 
