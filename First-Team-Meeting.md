@@ -37,7 +37,7 @@ Straight from the roadmap:
 
 •	Style guide (prettier, eslint)
 
-•	CSS (Preprocessors, Grid, et#c.)
+•	CSS (Preprocessors, Grid, etc.)
 
 •	Front End
 
@@ -46,4 +46,3 @@ Straight from the roadmap:
 
 ## 5. Anything else?
 
-6
