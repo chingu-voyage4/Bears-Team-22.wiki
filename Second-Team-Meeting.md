@@ -19,7 +19,9 @@
 ## Gustavo
 ### Employee Profile
 1. Set up schema for employee
-2. Create front end for user profile
+2. Create front and back end for registration
+3. Create front end for user profile
+4. Set up MongoDB
 
 ## 3. Anything else?
 
