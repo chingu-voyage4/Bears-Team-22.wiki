@@ -9,12 +9,14 @@
 * Sprints (every 7 days - first one over March 5th)
 * Coordinate and Assign Tasks
 ##  Luc
-## Employer Page
+### Mongo DB set up and registration
+### Employer Page
 1. Set up schema for employer (user, job, etc.)
 2. Create front end for registration (auth with linked too?)
-### Angel
-### Jesus
-### Gustavo
+3. Graph QL mutations and queries?
+## Angel
+## Jesus
+## Gustavo
 
 ## 3. Anything else?
 
