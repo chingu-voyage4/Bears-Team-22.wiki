@@ -17,6 +17,9 @@
 ## Angel
 ## Jesus
 ## Gustavo
+### Employee Profile
+1. Set up schema for employee
+2. Create front end for user profile
 
 ## 3. Anything else?
 
