@@ -16,6 +16,9 @@
 3. Graph QL mutations and queries?
 ## Angel
 ## Jesus
+1. Set up sass in the frontend
+2. set up react-router
+3. Start the homepage markup
 ## Gustavo
 ### Employee Profile
 1. Set up schema for employee
